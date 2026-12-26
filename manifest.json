@@ -1,0 +1,297 @@
+{
+  "titulo": "DiscoveryWeb — Álbum de presentaciones",
+  "version": 1,
+  "nota": "Bocetos de diseño etiquetados, no evidencia. Evidencia válida: captura real + medición dos veces.",
+  "repo": "PabloArboledai/discoveryweb-presentaciones",
+  "rama": "main",
+  "libros": [
+    {
+      "slug": "01-moonlight",
+      "titulo": "Moonlight + Sunshine",
+      "subtitulo": "Espejo de escritorio a máxima velocidad, como videojuego en streaming",
+      "estado": "Vivo: Moonlight instalado · ASUS: Sunshine pendiente · Honor: bloqueado por almacenamiento",
+      "imagenes": [
+        {
+          "archivo": "album/01-moonlight/00-portada.jpg",
+          "titulo": "Portada — Moonlight + Sunshine"
+        },
+        {
+          "archivo": "album/01-moonlight/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/01-moonlight/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/01-moonlight/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/01-moonlight/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/01-moonlight/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/01-moonlight/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/01-moonlight/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/01-moonlight/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/01-moonlight/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "02-vnc",
+      "titulo": "VNC completo y parecidos",
+      "subtitulo": "Administración universal: ver y controlar cualquier pantalla, en ambas direcciones",
+      "estado": "Vivo: AVNC + droidVNC-NG instalados · ASUS/ThinkPad: servidor VNC pendiente · Honor: almacenamiento",
+      "imagenes": [
+        {
+          "archivo": "album/02-vnc/00-portada.jpg",
+          "titulo": "Portada — VNC completo y parecidos"
+        },
+        {
+          "archivo": "album/02-vnc/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/02-vnc/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/02-vnc/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/02-vnc/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/02-vnc/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/02-vnc/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/02-vnc/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/02-vnc/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/02-vnc/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "03-screencast",
+      "titulo": "Screencast CDP + WebSocket binario",
+      "subtitulo": "El sitio completo de DiscoveryWeb sin corte, con touch inmediato",
+      "estado": "Kit/Tiempo real y selector de canal desplegados · Bridge CDP pendiente · Corte a la derecha por corregir",
+      "imagenes": [
+        {
+          "archivo": "album/03-screencast/00-portada.jpg",
+          "titulo": "Portada — Screencast CDP + WebSocket binario"
+        },
+        {
+          "archivo": "album/03-screencast/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/03-screencast/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/03-screencast/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/03-screencast/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/03-screencast/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/03-screencast/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/03-screencast/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/03-screencast/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/03-screencast/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "04-webrtc",
+      "titulo": "WebRTC espejo audio + video",
+      "subtitulo": "Video y audio juntos y sincronizados, con canal de datos para touch",
+      "estado": "Diseño e investigación listos · Extensión/cliente pendientes · Panel PTT por montar",
+      "imagenes": [
+        {
+          "archivo": "album/04-webrtc/00-portada.jpg",
+          "titulo": "Portada — WebRTC espejo audio + video"
+        },
+        {
+          "archivo": "album/04-webrtc/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/04-webrtc/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/04-webrtc/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/04-webrtc/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/04-webrtc/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/04-webrtc/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/04-webrtc/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/04-webrtc/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/04-webrtc/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "05-capsula",
+      "titulo": "Cápsula DiscoveryWeb (escritorio y móvil)",
+      "subtitulo": "App propia pantalla completa que exprime GPU, CPU y RAM de cada equipo",
+      "estado": "Investigación y paquete listos · Compilación/instalación pendientes · Honor bloqueado por espacio",
+      "imagenes": [
+        {
+          "archivo": "album/05-capsula/00-portada.jpg",
+          "titulo": "Portada — Cápsula DiscoveryWeb (escritorio y móvil)"
+        },
+        {
+          "archivo": "album/05-capsula/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/05-capsula/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/05-capsula/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/05-capsula/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/05-capsula/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/05-capsula/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/05-capsula/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/05-capsula/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/05-capsula/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "06-canales",
+      "titulo": "Canales y failover (todas las rutas)",
+      "subtitulo": "LAN, Tailscale, WireGuard y Cloudflare rankeados y conmutando solos",
+      "estado": "Selector Auto/LAN/Tailscale/WireGuard/Cloudflare desplegado · Ranking/failover pendientes",
+      "imagenes": [
+        {
+          "archivo": "album/06-canales/00-portada.jpg",
+          "titulo": "Portada — Canales y failover (todas las rutas)"
+        },
+        {
+          "archivo": "album/06-canales/01.jpg",
+          "titulo": "Cómo se verá"
+        },
+        {
+          "archivo": "album/06-canales/02.jpg",
+          "titulo": "Tecnologías que incluye"
+        },
+        {
+          "archivo": "album/06-canales/03.jpg",
+          "titulo": "Arquitectura (cómo fluye)"
+        },
+        {
+          "archivo": "album/06-canales/04.jpg",
+          "titulo": "Implementación en orden"
+        },
+        {
+          "archivo": "album/06-canales/05.jpg",
+          "titulo": "Rendimiento esperado y cómo se mide"
+        },
+        {
+          "archivo": "album/06-canales/06.jpg",
+          "titulo": "Seguridad"
+        },
+        {
+          "archivo": "album/06-canales/07.jpg",
+          "titulo": "Cómo se complementa (failover)"
+        },
+        {
+          "archivo": "album/06-canales/08.jpg",
+          "titulo": "Tiempo aproximado y por qué"
+        },
+        {
+          "archivo": "album/06-canales/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    }
+  ]
+}
