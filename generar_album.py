@@ -20,6 +20,8 @@ MODOS = [
     ("04-webrtc", "WebRTC audio + video", (251, 113, 133)),
     ("05-capsula", "Cápsula DiscoveryWeb", (251, 191, 36)),
     ("06-canales", "Canales y failover", (96, 165, 250)),
+    ("07-atajos-vivo", "Atajos volumen Vivo", (45, 212, 191)),
+    ("08-centro-capacitacion", "Centro de Capacitación", (244, 114, 182)),
 ]
 
 def font(path, size): return ImageFont.truetype(path, size)
@@ -114,7 +116,8 @@ def parse(path):
     return titulo, sub, estado, slides
 
 def main():
-    manifest = {"titulo": "DiscoveryWeb — Álbum de presentaciones", "version": 1,
+    manifest = {"titulo": "DiscoveryWeb — Centro de Capacitación (Presentaciones)", "version": 2,
+                "centro_capacitacion": {"audiencia": ["agentes","humanos"], "formatos": ["modulos","presentaciones","audios","videos"], "modulos": ["M1 Acceso total","M2 DiscoveryWeb y baul","M3 Moviles Vivo/Honor","M4 Herramientas skills/tools","M5 Equipo RRHH"]},
                 "nota": "Bocetos de diseño etiquetados, no evidencia. Evidencia válida: captura real + medición dos veces.",
                 "repo": "PabloArboledai/discoveryweb-presentaciones", "rama": "main", "libros": []}
     total_imgs = 0

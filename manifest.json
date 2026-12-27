@@ -1,6 +1,25 @@
 {
-  "titulo": "DiscoveryWeb — Álbum de presentaciones",
-  "version": 1,
+  "titulo": "DiscoveryWeb — Centro de Capacitación (Presentaciones)",
+  "version": 2,
+  "centro_capacitacion": {
+    "audiencia": [
+      "agentes",
+      "humanos"
+    ],
+    "formatos": [
+      "modulos",
+      "presentaciones",
+      "audios",
+      "videos"
+    ],
+    "modulos": [
+      "M1 Acceso total",
+      "M2 DiscoveryWeb y baul",
+      "M3 Moviles Vivo/Honor",
+      "M4 Herramientas skills/tools",
+      "M5 Equipo RRHH"
+    ]
+  },
   "nota": "Bocetos de diseño etiquetados, no evidencia. Evidencia válida: captura real + medición dos veces.",
   "repo": "PabloArboledai/discoveryweb-presentaciones",
   "rama": "main",
@@ -289,6 +308,110 @@
         },
         {
           "archivo": "album/06-canales/09.jpg",
+          "titulo": "Estado y siguiente paso"
+        }
+      ]
+    },
+    {
+      "slug": "07-atajos-vivo",
+      "titulo": "Atajos volumen Vivo",
+      "subtitulo": "Vol- graba, Vol+ envía: cómo funciona, latencia y estado real",
+      "estado": "DESACTIVADO hasta prueba física seguida de Ricardo (19:45 MST no grabó/envió; 19:45 envió una vez, latencia alta por analizar)",
+      "imagenes": [
+        {
+          "archivo": "album/07-atajos-vivo/00-portada.jpg",
+          "titulo": "Portada — Atajos volumen Vivo"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/01.jpg",
+          "titulo": "Qué hace"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/02.jpg",
+          "titulo": "Las piezas"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/03.jpg",
+          "titulo": "Flujo Vol- grabar"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/04.jpg",
+          "titulo": "Flujo Vol+ enviar"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/05.jpg",
+          "titulo": "Nunca stop, fail-closed"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/06.jpg",
+          "titulo": "Latencia: de dónde sale"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/07.jpg",
+          "titulo": "Optimizaciones hechas y pendientes"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/08.jpg",
+          "titulo": "Failover y checkpoints"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/09.jpg",
+          "titulo": "Estado real hoy"
+        },
+        {
+          "archivo": "album/07-atajos-vivo/10.jpg",
+          "titulo": "Cómo se cierra en verde"
+        }
+      ]
+    },
+    {
+      "slug": "08-centro-capacitacion",
+      "titulo": "Centro de Capacitación",
+      "subtitulo": "Módulos, audios, videos y presentaciones para agentes y humanos",
+      "estado": "Primera versión 2026-12-26 · 8 libros · área educativa en Presentaciones",
+      "imagenes": [
+        {
+          "archivo": "album/08-centro-capacitacion/00-portada.jpg",
+          "titulo": "Portada — Centro de Capacitación"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/01.jpg",
+          "titulo": "Qué es este centro"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/02.jpg",
+          "titulo": "Mapa de módulos"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/03.jpg",
+          "titulo": "Dónde está cada cosa"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/04.jpg",
+          "titulo": "Cómo estudiar un módulo"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/05.jpg",
+          "titulo": "Audios y videos"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/06.jpg",
+          "titulo": "Roles de capacitación RRHH"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/07.jpg",
+          "titulo": "Reglas de oro"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/08.jpg",
+          "titulo": "Módulo atajos volumen Vivo"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/09.jpg",
+          "titulo": "Cómo se agrega un tema nuevo"
+        },
+        {
+          "archivo": "album/08-centro-capacitacion/10.jpg",
           "titulo": "Estado y siguiente paso"
         }
       ]
