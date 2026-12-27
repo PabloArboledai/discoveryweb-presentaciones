@@ -97,7 +97,7 @@ export default function PresentacionesSection() {
 
   return (
     <div style={{ padding: 18, color: '#e2e8f0' }}>
-      <h2 style={{ margin: '4px 0' }}>📚 Presentaciones</h2>
+      <h2 style={{ margin: '4px 0' }}>🎓 Centro de Capacitación</h2><p style={{ color: '#7dd3fc', marginTop: 0 }}>Módulos agentes+humanos · M1 Acceso · M2 DiscoveryWeb/baúl · M3 Móviles · M4 Herramientas · M5 RRHH · presentaciones, audios y videos</p>
       <p style={{ color: '#94a3b8', marginTop: 0 }}>
         Álbum de imágenes consultado en vivo desde GitHub
         (PabloArboledai/discoveryweb-presentaciones). Bocetos de diseño etiquetados, no evidencia.
